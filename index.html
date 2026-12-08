@@ -14,10 +14,10 @@
       height: 100vh;
       background: #000000;
     }
-    img {
-      max-width: 8000%;
-      max-height: 8000%;
-      animation: spin 9s linear infinite;
+    .awayspins {
+      max-width: 1000%;
+      max-height: 1000%;
+      animation: spin 10s linear infinite;
       will-change: transform;
     }
     @keyframes spin {
@@ -27,6 +27,31 @@
   </style>
 </head>
 <body>
-  <img src="lua.png" alt = "moon">
+  <button id="w">up</button>
+  <button id="a">left</button>
+  <button id="s">down</button>
+  <button id="d">right</button>
+  <img id = "1" class="awayspins" src="lua.png" alt = "moon">
+  <script>
+    cont moon = document.getElementById("1");
+    let x =0;
+    let y =0;
+    func up(){
+      y=y+10;
+      moon.style.transform = `translate(${x}px, ${y}px)`
+    };
+    func left():
+      x=x-10;
+      moon.style.transform = `translate(${x}px, ${y}px)`
+    };
+    func right():
+      x=x+10;
+      moon.style.transform = `translate(${x}px, ${y}px)`
+    };
+    func down()
+      y=y-10;
+      moon.style.transform = `translate(${x}px, ${y}px)`
+    };
+  </script>
 </body>
 </html>
